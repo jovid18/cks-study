@@ -1,2 +1,4 @@
 .claude/settings.local.json
 captures/
+terraform/.terraform/
+terraform/*.tfstate*
