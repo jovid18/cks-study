@@ -3,7 +3,7 @@
 Killer Shell의 CKS 강의(유튜브)를 보며 공부한다. 현재 상태는 `progress.md`에 둔다.
 
 - 강의: https://www.youtube.com/watch?v=d9xfB5qaOfg (총 11:06:39)
-- 시작·종료·캡처는 `/cks` 스킬(`.claude/skills/cks/SKILL.md`)로 한다.
+- 시작·종료·캡처는 `/start`, `/finish`, `/capture` 스킬(`.claude/skills/`)로 한다.
 
 ## 문서 원칙
 
